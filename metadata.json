@@ -1,0 +1,5 @@
+{
+  "name": "440CLINIC Display System",
+  "description": "A high-visibility TV dashboard for 440CLINIC to manage and project professional schedules and resource allocation via Google Calendar integration.",
+  "requestFramePermissions": []
+}
